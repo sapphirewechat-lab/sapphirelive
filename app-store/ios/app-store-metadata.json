@@ -1,0 +1,189 @@
+{
+  "appName": "Sapphire Live - Video Call",
+  "subtitle": "Connect. Stream. Play.",
+  "description": {
+    "short": "Worldwide video calling platform with live streaming, games, and social features.",
+    "full": "Sapphire Live is the ultimate video calling and live streaming platform that brings people together from around the world.\n\n🎥 VIDEO FEATURES\n• HD 1-on-1 video calls\n• Random video chat (meet new people)\n• Party rooms (group video chat)\n• Live streaming for influencers\n• Premium video filters and effects\n\n🎮 ENTERTAINMENT\n• 14+ exciting betting games\n• Interactive game lobby\n• Leaderboards and achievements (50+)\n• Reels and short videos\n• Virtual gifts and animations\n\n💎 PREMIUM FEATURES\n• 6 VIP subscription tiers\n• Exclusive badges and perks\n• Priority support\n• Ad-free experience\n• Diamond rewards system\n\n🌍 GLOBAL COMMUNITY\n• Connect with users from 33 countries\n• Support for 8 languages\n• Location-based filters\n• Real-time messaging\n• Friend system and profiles\n\n🛡️ SAFETY & SECURITY\n• AI-powered content moderation\n• 2FA authentication\n• Screenshot prevention\n• 18+ age verification\n• Report and block features\n\n💰 FOR INFLUENCERS\n• Professional live streaming tools\n• Earnings dashboard\n• Analytics and insights\n• Revenue sharing program\n• Agency management\n\nJoin millions of users on Sapphire Live and experience the next generation of social video interaction!\n\nNOTE: This app contains in-app purchases and is intended for users 18 years and older."
+  },
+  "keywords": [
+    "video call",
+    "live stream",
+    "social",
+    "chat",
+    "games",
+    "vip",
+    "diamonds",
+    "influencer",
+    "party room",
+    "random call"
+  ],
+  "category": {
+    "primary": "Social Networking",
+    "secondary": "Entertainment"
+  },
+  "pricing": {
+    "model": "Free",
+    "inAppPurchases": true
+  },
+  "ageRating": "17+",
+  "contentRatings": {
+    "frequentInfrequentMature": "Frequent/Intense",
+    "alcoholTobaccoDrugs": "None",
+    "medicalTreatment": "None",
+    "profanityOrCrudeHumor": "Infrequent/Mild",
+    "sexualContentNudity": "Infrequent/Mild",
+    "cartoonFantasyViolence": "None",
+    "realisticViolence": "None",
+    "horrorFearThemes": "None",
+    "gamblingSimulated": "Frequent/Intense"
+  },
+  "supportURL": "https://support.sapphirelive.com",
+  "marketingURL": "https://sapphirelive.com",
+  "privacyPolicyURL": "https://sapphirelive.com/legal/privacy-policy",
+  "termsOfServiceURL": "https://sapphirelive.com/legal/terms-of-service",
+  "releaseNotes": {
+    "version": "2.6.0",
+    "whatsNew": "🎉 What's New in Sapphire Live 2.6.0\n\n✨ NEW FEATURES\n• Enhanced party room experience\n• 3 new betting games added\n• Improved video quality and stability\n• New achievement system\n• Updated UI with better animations\n\n🔧 IMPROVEMENTS\n• Faster app performance\n• Better connection quality indicators\n• Optimized battery usage\n• Improved AI moderation\n• Bug fixes and stability improvements\n\n💎 REWARDS\n• New VIP benefits\n• Daily login bonuses\n• Referral program improvements\n\nThank you for using Sapphire Live! Rate us 5 stars if you love the app ⭐⭐⭐⭐⭐"
+  },
+  "appStoreDetails": {
+    "bundleId": "com.sapphirelive.app",
+    "sku": "SAPPHIRE_LIVE_001",
+    "teamId": "[YOUR_TEAM_ID]",
+    "minimumOSVersion": "13.0",
+    "deviceSupport": [
+      "iPhone",
+      "iPad"
+    ],
+    "orientations": [
+      "Portrait",
+      "Landscape"
+    ]
+  },
+  "screenshots": {
+    "iPhone6.5": [
+      {
+        "filename": "iphone-6.5-1-home.png",
+        "description": "Home screen with premium influencers"
+      },
+      {
+        "filename": "iphone-6.5-2-video-call.png",
+        "description": "HD video calling interface"
+      },
+      {
+        "filename": "iphone-6.5-3-games.png",
+        "description": "Interactive game lobby"
+      },
+      {
+        "filename": "iphone-6.5-4-live-stream.png",
+        "description": "Watch live streams"
+      },
+      {
+        "filename": "iphone-6.5-5-vip.png",
+        "description": "VIP membership benefits"
+      }
+    ],
+    "iPhone5.5": [
+      {
+        "filename": "iphone-5.5-1-home.png",
+        "description": "Home screen"
+      },
+      {
+        "filename": "iphone-5.5-2-video-call.png",
+        "description": "Video calling"
+      },
+      {
+        "filename": "iphone-5.5-3-games.png",
+        "description": "Games lobby"
+      }
+    ],
+    "iPad12.9": [
+      {
+        "filename": "ipad-12.9-1-home.png",
+        "description": "iPad optimized interface"
+      },
+      {
+        "filename": "ipad-12.9-2-party-room.png",
+        "description": "Party room on iPad"
+      }
+    ]
+  },
+  "appPreview": {
+    "videoURL": "https://cdn.sapphirelive.com/app-preview-ios.mp4",
+    "duration": "30 seconds",
+    "description": "See Sapphire Live in action"
+  },
+  "inAppPurchases": [
+    {
+      "productId": "com.sapphirelive.diamonds.tier1",
+      "name": "100 Diamonds",
+      "price": "$0.99",
+      "type": "Consumable"
+    },
+    {
+      "productId": "com.sapphirelive.diamonds.tier2",
+      "name": "500 Diamonds",
+      "price": "$4.99",
+      "type": "Consumable"
+    },
+    {
+      "productId": "com.sapphirelive.diamonds.tier3",
+      "name": "1,000 Diamonds",
+      "price": "$9.99",
+      "type": "Consumable"
+    },
+    {
+      "productId": "com.sapphirelive.diamonds.tier4",
+      "name": "5,000 Diamonds",
+      "price": "$49.99",
+      "type": "Consumable"
+    },
+    {
+      "productId": "com.sapphirelive.vip.bronze",
+      "name": "Bronze VIP - Monthly",
+      "price": "$4.99",
+      "type": "Auto-Renewable Subscription"
+    },
+    {
+      "productId": "com.sapphirelive.vip.silver",
+      "name": "Silver VIP - Monthly",
+      "price": "$9.99",
+      "type": "Auto-Renewable Subscription"
+    },
+    {
+      "productId": "com.sapphirelive.vip.gold",
+      "name": "Gold VIP - Monthly",
+      "price": "$19.99",
+      "type": "Auto-Renewable Subscription"
+    },
+    {
+      "productId": "com.sapphirelive.vip.platinum",
+      "name": "Platinum VIP - Monthly",
+      "price": "$49.99",
+      "type": "Auto-Renewable Subscription"
+    },
+    {
+      "productId": "com.sapphirelive.vip.diamond",
+      "name": "Diamond VIP - Monthly",
+      "price": "$99.99",
+      "type": "Auto-Renewable Subscription"
+    },
+    {
+      "productId": "com.sapphirelive.vip.royal",
+      "name": "Royal VIP - Monthly",
+      "price": "$199.99",
+      "type": "Auto-Renewable Subscription"
+    }
+  ],
+  "testFlightInfo": {
+    "betaTestingEnabled": true,
+    "internalTesters": 25,
+    "externalTesters": 10000,
+    "testFlightDescription": "Test the latest features of Sapphire Live before public release. Your feedback helps us improve the app!"
+  },
+  "contacts": {
+    "firstName": "[Your First Name]",
+    "lastName": "[Your Last Name]",
+    "email": "appstore@sapphirelive.com",
+    "phone": "+1-XXX-XXX-XXXX"
+  }
+}

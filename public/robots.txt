@@ -1,0 +1,41 @@
+# Sapphire Live - Robots.txt
+# Production configuration
+
+# Allow all search engines
+User-agent: *
+Allow: /
+
+# Specific rules for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Disallow sensitive areas
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*.xml$
+
+# Disallow user-generated content that shouldn't be indexed
+Disallow: /user/*/private/
+Disallow: /messages/
+Disallow: /chat/
+
+# Allow media and assets
+Allow: /images/
+Allow: /assets/
+Allow: /static/
+
+# Sitemap location
+Sitemap: https://sapphirelive.com/sitemap.xml
+Sitemap: https://app.sapphirelive.com/sitemap.xml
+Sitemap: https://influencer.sapphirelive.com/sitemap.xml
+
+# Host (preferred domain)
+Host: https://sapphirelive.com

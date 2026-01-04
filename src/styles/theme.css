@@ -1,0 +1,592 @@
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================
+   RESPONSIVE DESIGN SYSTEM (Chamet Style)
+   Mobile-First Auto-Adaptive Layout & Typography
+   ============================================ */
+
+/* ============================================
+   FLUID TYPOGRAPHY SYSTEM
+   Auto-scaling fonts that fit any screen
+   ============================================ */
+
+:root {
+  /* Fluid Font Sizes (320px -> 1920px viewport) */
+  --font-xs: clamp(0.625rem, 0.57rem + 0.17vw, 0.75rem);      /* 10px -> 12px */
+  --font-sm: clamp(0.75rem, 0.68rem + 0.21vw, 0.875rem);      /* 12px -> 14px */
+  --font-base: clamp(0.875rem, 0.79rem + 0.26vw, 1rem);       /* 14px -> 16px */
+  --font-lg: clamp(1rem, 0.92rem + 0.26vw, 1.125rem);         /* 16px -> 18px */
+  --font-xl: clamp(1.125rem, 1.04rem + 0.26vw, 1.25rem);      /* 18px -> 20px */
+  --font-2xl: clamp(1.25rem, 1.08rem + 0.52vw, 1.5rem);       /* 20px -> 24px */
+  --font-3xl: clamp(1.5rem, 1.25rem + 0.78vw, 1.875rem);      /* 24px -> 30px */
+  --font-4xl: clamp(1.75rem, 1.42rem + 1.04vw, 2.25rem);      /* 28px -> 36px */
+  --font-5xl: clamp(2rem, 1.33rem + 2.08vw, 3rem);            /* 32px -> 48px */
+  --font-6xl: clamp(2.5rem, 1.67rem + 2.60vw, 3.75rem);       /* 40px -> 60px */
+  --font-7xl: clamp(3rem, 2.00rem + 3.13vw, 4.5rem);          /* 48px -> 72px */
+
+  /* Font Families (Chamet Style) */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Fira Code", "Courier New", monospace;
+
+  /* Font Weights */
+  --font-thin: 100;
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+  --font-black: 900;
+
+  /* Line Heights */
+  --leading-tight: 1.2;
+  --leading-snug: 1.4;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.8;
+  --leading-loose: 2;
+
+  /* Letter Spacing */
+  --tracking-tighter: -0.04em;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.02em;
+  --tracking-wider: 0.04em;
+}
+
+/* Apply base font to body */
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--font-base);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-normal);
+  font-weight: var(--font-normal);
+}
+
+/* Fluid Typography Classes */
+.text-fluid-xs { font-size: var(--font-xs); }
+.text-fluid-sm { font-size: var(--font-sm); }
+.text-fluid-base { font-size: var(--font-base); }
+.text-fluid-lg { font-size: var(--font-lg); }
+.text-fluid-xl { font-size: var(--font-xl); }
+.text-fluid-2xl { font-size: var(--font-2xl); }
+.text-fluid-3xl { font-size: var(--font-3xl); }
+.text-fluid-4xl { font-size: var(--font-4xl); }
+.text-fluid-5xl { font-size: var(--font-5xl); }
+.text-fluid-6xl { font-size: var(--font-6xl); }
+.text-fluid-7xl { font-size: var(--font-7xl); }
+
+/* Heading Styles with Fluid Typography */
+h1, .h1 {
+  font-size: var(--font-5xl);
+  font-weight: var(--font-black);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tighter);
+  margin: 0;
+}
+
+h2, .h2 {
+  font-size: var(--font-4xl);
+  font-weight: var(--font-extrabold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  margin: 0;
+}
+
+h3, .h3 {
+  font-size: var(--font-3xl);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+  margin: 0;
+}
+
+h4, .h4 {
+  font-size: var(--font-2xl);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-normal);
+  margin: 0;
+}
+
+h5, .h5 {
+  font-size: var(--font-xl);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-normal);
+  margin: 0;
+}
+
+h6, .h6 {
+  font-size: var(--font-lg);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-normal);
+  margin: 0;
+}
+
+/* Paragraph Styles */
+p {
+  font-size: var(--font-base);
+  line-height: var(--leading-normal);
+  margin: 0;
+}
+
+/* Small Text */
+small, .text-small {
+  font-size: var(--font-sm);
+  line-height: var(--leading-snug);
+}
+
+/* Caption Text */
+.caption {
+  font-size: var(--font-xs);
+  line-height: var(--leading-snug);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Display Text (Hero) */
+.display-text {
+  font-size: var(--font-6xl);
+  font-weight: var(--font-black);
+  line-height: 1.1;
+  letter-spacing: var(--tracking-tighter);
+}
+
+@media (min-width: 768px) {
+  .display-text {
+    font-size: var(--font-7xl);
+  }
+}
+
+/* Text Alignment Utilities */
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+/* Text Truncation */
+.truncate-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.truncate-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.truncate-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Gradient Text (Chamet Style) */
+.gradient-text {
+  background: linear-gradient(135deg, #e879f9 0%, #ec4899 50%, #e879f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-purple {
+  background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-blue {
+  background: linear-gradient(135deg, #60a5fa 0%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Text Glow Effects */
+.text-glow {
+  text-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+}
+
+.text-glow-pink {
+  text-shadow: 0 0 20px rgba(236, 72, 153, 0.5);
+}
+
+.text-glow-strong {
+  text-shadow: 
+    0 0 10px rgba(168, 85, 247, 0.8),
+    0 0 20px rgba(236, 72, 153, 0.6),
+    0 0 30px rgba(168, 85, 247, 0.4);
+}
+
+/* Animated Gradient Text */
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.gradient-text-animated {
+  background: linear-gradient(90deg, #e879f9, #ec4899, #a855f7, #e879f9);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradient-shift 3s ease infinite;
+}
+
+/* Responsive Font Utilities */
+@media (max-width: 639px) {
+  .mobile-text-center { text-align: center; }
+  .mobile-text-left { text-align: left; }
+}
+
+@media (min-width: 640px) {
+  .sm-text-center { text-align: center; }
+  .sm-text-left { text-align: left; }
+}
+
+@media (min-width: 1024px) {
+  .lg-text-left { text-align: left; }
+  .lg-text-center { text-align: center; }
+}
+
+/* Reading Width Constraints */
+.reading-width-narrow {
+  max-width: 40ch;
+}
+
+.reading-width-normal {
+  max-width: 65ch;
+}
+
+.reading-width-wide {
+  max-width: 80ch;
+}
+
+/* Mobile Viewport Fix - 100% height/width */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  position: fixed;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: none;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+  overflow: hidden;
+}
+
+/* Safe Area Support for Mobile Devices (iPhone X+, Android) */
+@supports (padding: env(safe-area-inset-bottom)) {
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top);
+  }
+  
+  .safe-area-bottom {
+    padding-bottom: max(env(safe-area-inset-bottom), 12px);
+  }
+  
+  .safe-area-left {
+    padding-left: env(safe-area-inset-left);
+  }
+  
+  .safe-area-right {
+    padding-right: env(safe-area-inset-right);
+  }
+
+  .safe-area-inset {
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
+
+/* Prevent zoom on input focus (iOS Safari Fix) */
+@media screen and (max-width: 767px) {
+  input,
+  select,
+  textarea,
+  button {
+    font-size: 16px !important;
+  }
+}
+
+/* Prevent pull-to-refresh (PWA behavior) */
+body {
+  overscroll-behavior-y: contain;
+}
+
+/* Touch Action Optimizations */
+.touch-action-pan-y {
+  touch-action: pan-y;
+}
+
+.touch-action-none {
+  touch-action: none;
+}
+
+/* Hide scrollbar utility */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar utility - Alternative name */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom Scrollbar - Slim Version for Live Streams */
+.custom-scrollbar-slim {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(168, 85, 247, 0.6) rgba(31, 41, 55, 0.3);
+}
+
+.custom-scrollbar-slim::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.custom-scrollbar-slim::-webkit-scrollbar-track {
+  background: rgba(31, 41, 55, 0.3);
+  border-radius: 10px;
+}
+
+.custom-scrollbar-slim::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #a855f7 0%, #ec4899 100%);
+  border-radius: 10px;
+}
+
+.custom-scrollbar-slim::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #c084fc 0%, #f472b6 100%);
+}
+
+/* Custom Animations */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+:root {
+  --font-size: 16px;
+  --background: #0f0a1e;
+  --foreground: #ffffff;
+  --card: #1a1331;
+  --card-foreground: #ffffff;
+  --popover: #1a1331;
+  --popover-foreground: #ffffff;
+  --primary: #9333ea;
+  --primary-foreground: #ffffff;
+  --secondary: #2d1f47;
+  --secondary-foreground: #ffffff;
+  --muted: #2d1f47;
+  --muted-foreground: #a78bca;
+  --accent: #ec4899;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(147, 51, 234, 0.3);
+  --input: rgba(147, 51, 234, 0.3);
+  --input-background: #2d1f47;
+  --switch-background: #2d1f47;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #9333ea;
+  --chart-1: #9333ea;
+  --chart-2: #ec4899;
+  --chart-3: #8b5cf6;
+  --chart-4: #f97316;
+  --chart-5: #06b6d4;
+  --radius: 0.625rem;
+  --sidebar: #0f0a1e;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #9333ea;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #2d1f47;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgba(147, 51, 234, 0.3);
+  --sidebar-ring: #9333ea;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}

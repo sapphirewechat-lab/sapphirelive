@@ -1,0 +1,308 @@
+{
+  "appName": "Sapphire Live - Video Call & Live Stream",
+  "shortDescription": "Global video calling platform with live streaming, interactive games, and premium social features.",
+  "fullDescription": "🌟 Sapphire Live - Connect the World\n\nSapphire Live is the ultimate video calling and live streaming platform that brings people together from around the globe. Whether you want to make new friends, watch live streams, or enjoy interactive games, Sapphire Live has everything you need!\n\n🎥 AMAZING VIDEO FEATURES\n• Crystal-clear HD video calls\n• Random video chat to meet new people\n• Party rooms for group video fun\n• Professional live streaming for creators\n• Premium video filters and AR effects\n• Screen recording protection\n\n🎮 FUN & ENTERTAINMENT\n• 14+ exciting betting games (Color Prediction, Roulette, Dice, Slots, and more!)\n• Interactive game lobby with real-time multiplayer\n• Comprehensive leaderboard system\n• 50+ achievements to unlock\n• Short video reels and stories\n• Virtual gifts with stunning animations\n\n💎 PREMIUM VIP EXPERIENCE\n• 6 exclusive VIP tiers (Bronze to Royal)\n• Special badges and profile frames\n• Priority customer support\n• Exclusive features and benefits\n• Ad-free browsing\n• Diamond rewards and bonuses\n\n🌍 GLOBAL COMMUNITY\n• Connect with users from 33 countries\n• Available in 8 languages\n• Smart location-based matching\n• Real-time messaging and chat\n• Friend system with online status\n• Enhanced user profiles\n\n🛡️ SAFETY & SECURITY FIRST\n• AI-powered content moderation\n• Two-factor authentication (2FA)\n• Screenshot and recording prevention\n• Strict 18+ age verification\n• Report and block features\n• Encrypted video calls\n\n💰 FOR CONTENT CREATORS\n• Professional live streaming studio\n• Comprehensive earnings dashboard\n• Advanced analytics and insights\n• Transparent revenue sharing\n• 3-tier agency management system\n• Influencer blog platform\n\n✨ KEY FEATURES\n• Free to download and use\n• No hidden fees (optional in-app purchases)\n• Regular updates with new features\n• 24/7 customer support\n• Optimized for all Android devices\n• Low data usage mode available\n• Works on 4G/5G and WiFi\n\n🎯 PERFECT FOR:\n• Making international friends\n• Learning new languages\n• Watching talented performers\n• Playing social games\n• Earning as an influencer\n• Finding video chat partners\n• Joining party rooms\n• Collecting achievements\n\n📱 COMPATIBLE DEVICES\n• Phones running Android 8.0 and above\n• Tablets (optimized interface)\n• Both portrait and landscape modes\n\n⚠️ IMPORTANT INFORMATION\n• Age restriction: 18+ only\n• Contains in-app purchases (optional)\n• Requires camera and microphone permissions for video calls\n• Internet connection required\n• Simulated gambling (virtual currency only, no real money)\n\n🏆 WHY CHOOSE SAPPHIRE LIVE?\n• Trusted by millions worldwide\n• Highly rated by users\n• Regular feature updates\n• Active community\n• Responsive support team\n• Fair and transparent policies\n\nDownload Sapphire Live now and join the global community! Make friends, have fun, and experience the future of social video interaction!\n\n📧 SUPPORT\nNeed help? Contact us at support@sapphirelive.com\n\n🔗 FOLLOW US\nWebsite: https://sapphirelive.com\nPrivacy Policy: https://sapphirelive.com/legal/privacy-policy\nTerms of Service: https://sapphirelive.com/legal/terms-of-service\n\n© 2026 Sapphire Live. All rights reserved.",
+  "category": "Social",
+  "contentRating": "Mature 17+",
+  "tags": [
+    "video call",
+    "live streaming",
+    "social network",
+    "chat",
+    "video chat",
+    "random call",
+    "games",
+    "entertainment",
+    "influencer",
+    "vip membership"
+  ],
+  "pricing": {
+    "isFree": true,
+    "containsAds": false,
+    "inAppPurchases": "₹70 - ₹15,000 per item"
+  },
+  "appDetails": {
+    "packageName": "com.sapphirelive.app",
+    "versionName": "2.6.0",
+    "versionCode": 260,
+    "minimumSDK": 26,
+    "targetSDK": 34,
+    "applicationId": "com.sapphirelive.app"
+  },
+  "releaseNotes": {
+    "en-US": "🎉 What's New in Version 2.6.0\n\n✨ NEW FEATURES\n• Enhanced party room experience with better video quality\n• 3 brand new betting games (Plinko, Mines, Crash)\n• Redesigned achievement system with 50+ badges\n• Improved live streaming studio tools\n• New VIP benefits and rewards\n\n🔧 IMPROVEMENTS\n• 40% faster app launch time\n• Optimized video call connection\n• Better network quality indicators\n• Reduced battery consumption\n• Enhanced AI content moderation\n• Smoother animations throughout\n\n🐛 BUG FIXES\n• Fixed occasional video freeze issue\n• Resolved payment notification delays\n• Fixed profile photo upload on some devices\n• Corrected gift animation glitches\n• Various stability improvements\n\n💎 SPECIAL OFFERS\n• New user bonuses: Get 100 free diamonds!\n• Referral rewards increased by 50%\n• Daily login streak rewards\n\nThank you for being part of Sapphire Live! Please rate us 5 stars ⭐⭐⭐⭐⭐ if you enjoy the app!",
+    "hi-IN": "🎉 संस्करण 2.6.0 में नया क्या है\n\n✨ नई सुविधाएँ\n• बेहतर वीडियो गुणवत्ता के साथ पार्टी रूम\n• 3 नए गेम जोड़े गए\n• 50+ उपलब्धियाँ\n\n🔧 सुधार\n• तेज़ ऐप लॉन्च\n• बेहतर कनेक्शन\n• बैटरी बचत\n\n💎 विशेष ऑफर\n• नए यूजर को 100 मुफ्त डायमंड!\n\nथैंक यू! हमें 5 स्टार रेटिंग दें ⭐⭐⭐⭐⭐"
+  },
+  "screenshots": {
+    "phone": [
+      {
+        "filename": "phone-1-home.png",
+        "title": "Home Screen",
+        "description": "Browse premium influencers and popular live streams"
+      },
+      {
+        "filename": "phone-2-video-call.png",
+        "title": "HD Video Calls",
+        "description": "Crystal clear 1-on-1 video calls"
+      },
+      {
+        "filename": "phone-3-games.png",
+        "title": "Interactive Games",
+        "description": "14+ fun betting games to play"
+      },
+      {
+        "filename": "phone-4-live-stream.png",
+        "title": "Live Streaming",
+        "description": "Watch and interact with live broadcasters"
+      },
+      {
+        "filename": "phone-5-party-room.png",
+        "title": "Party Rooms",
+        "description": "Group video chat with friends"
+      },
+      {
+        "filename": "phone-6-vip.png",
+        "title": "VIP Membership",
+        "description": "Exclusive benefits and rewards"
+      },
+      {
+        "filename": "phone-7-profile.png",
+        "title": "User Profile",
+        "description": "Customize your profile and track achievements"
+      },
+      {
+        "filename": "phone-8-messaging.png",
+        "title": "Real-time Chat",
+        "description": "Message friends instantly"
+      }
+    ],
+    "tablet7inch": [
+      {
+        "filename": "tablet-7-1-home.png",
+        "description": "Tablet optimized home screen"
+      },
+      {
+        "filename": "tablet-7-2-video.png",
+        "description": "Enhanced video calling on tablet"
+      }
+    ],
+    "tablet10inch": [
+      {
+        "filename": "tablet-10-1-home.png",
+        "description": "Full tablet experience"
+      },
+      {
+        "filename": "tablet-10-2-party.png",
+        "description": "Party room on large screen"
+      }
+    ]
+  },
+  "featureGraphic": {
+    "filename": "feature-graphic.png",
+    "dimensions": "1024x500"
+  },
+  "promoVideo": {
+    "youtubeURL": "https://www.youtube.com/watch?v=XXXXX",
+    "duration": "30 seconds"
+  },
+  "appIcon": {
+    "filename": "ic_launcher.png",
+    "dimensions": "512x512",
+    "format": "PNG",
+    "hasTransparency": false
+  },
+  "inAppProducts": [
+    {
+      "productId": "diamonds_100",
+      "title": "100 Diamonds",
+      "description": "Get 100 diamonds to use in the app",
+      "price": "₹70",
+      "priceUSD": "$0.99"
+    },
+    {
+      "productId": "diamonds_500",
+      "title": "500 Diamonds",
+      "description": "Get 500 diamonds (Best Value!)",
+      "price": "₹350",
+      "priceUSD": "$4.99"
+    },
+    {
+      "productId": "diamonds_1000",
+      "title": "1,000 Diamonds",
+      "description": "Get 1,000 diamonds",
+      "price": "₹700",
+      "priceUSD": "$9.99"
+    },
+    {
+      "productId": "diamonds_5000",
+      "title": "5,000 Diamonds",
+      "description": "Get 5,000 diamonds (Popular!)",
+      "price": "₹3,500",
+      "priceUSD": "$49.99"
+    },
+    {
+      "productId": "vip_bronze_monthly",
+      "title": "Bronze VIP - Monthly",
+      "description": "Bronze VIP membership for 1 month",
+      "price": "₹350",
+      "priceUSD": "$4.99",
+      "subscriptionPeriod": "1 month",
+      "autoRenewing": true
+    },
+    {
+      "productId": "vip_silver_monthly",
+      "title": "Silver VIP - Monthly",
+      "description": "Silver VIP membership for 1 month",
+      "price": "₹700",
+      "priceUSD": "$9.99",
+      "subscriptionPeriod": "1 month",
+      "autoRenewing": true
+    },
+    {
+      "productId": "vip_gold_monthly",
+      "title": "Gold VIP - Monthly",
+      "description": "Gold VIP membership for 1 month",
+      "price": "₹1,400",
+      "priceUSD": "$19.99",
+      "subscriptionPeriod": "1 month",
+      "autoRenewing": true
+    },
+    {
+      "productId": "vip_platinum_monthly",
+      "title": "Platinum VIP - Monthly",
+      "description": "Platinum VIP membership for 1 month",
+      "price": "₹3,500",
+      "priceUSD": "$49.99",
+      "subscriptionPeriod": "1 month",
+      "autoRenewing": true
+    },
+    {
+      "productId": "vip_diamond_monthly",
+      "title": "Diamond VIP - Monthly",
+      "description": "Diamond VIP membership for 1 month",
+      "price": "₹7,000",
+      "priceUSD": "$99.99",
+      "subscriptionPeriod": "1 month",
+      "autoRenewing": true
+    },
+    {
+      "productId": "vip_royal_monthly",
+      "title": "Royal VIP - Monthly",
+      "description": "Royal VIP membership for 1 month (Ultimate!)",
+      "price": "₹15,000",
+      "priceUSD": "$199.99",
+      "subscriptionPeriod": "1 month",
+      "autoRenewing": true
+    }
+  ],
+  "permissions": {
+    "required": [
+      "INTERNET",
+      "CAMERA",
+      "RECORD_AUDIO",
+      "ACCESS_NETWORK_STATE",
+      "VIBRATE"
+    ],
+    "optional": [
+      "ACCESS_FINE_LOCATION",
+      "READ_EXTERNAL_STORAGE",
+      "WRITE_EXTERNAL_STORAGE"
+    ]
+  },
+  "testTrack": {
+    "internalTesting": {
+      "enabled": true,
+      "testers": 100
+    },
+    "closedTesting": {
+      "enabled": true,
+      "testers": 1000
+    },
+    "openTesting": {
+      "enabled": true,
+      "countries": ["IN", "US", "GB", "CA", "AU"]
+    }
+  },
+  "storePresence": {
+    "countries": [
+      "IN",
+      "US",
+      "GB",
+      "CA",
+      "AU",
+      "PK",
+      "BD",
+      "ID",
+      "MY",
+      "SG",
+      "PH",
+      "TH",
+      "VN",
+      "AE",
+      "SA",
+      "BR",
+      "MX",
+      "AR"
+    ],
+    "excludedCountries": []
+  },
+  "dataSafety": {
+    "dataCollected": {
+      "personalInfo": {
+        "name": true,
+        "email": true,
+        "phone": false,
+        "address": false,
+        "photos": true
+      },
+      "location": {
+        "approximateLocation": true,
+        "preciseLocation": false
+      },
+      "financialInfo": {
+        "purchases": true,
+        "paymentInfo": false
+      },
+      "messages": {
+        "emails": false,
+        "sms": false,
+        "inAppMessages": true
+      },
+      "photos": {
+        "photos": true,
+        "videos": true
+      },
+      "audioFiles": {
+        "voiceRecordings": false,
+        "musicFiles": false
+      },
+      "appActivity": {
+        "appInteractions": true,
+        "inAppSearchHistory": true,
+        "installedApps": false
+      },
+      "deviceOrOtherIdentifiers": {
+        "deviceId": true
+      }
+    },
+    "dataSharing": {
+      "sharedWithThirdParties": true,
+      "purposes": [
+        "App functionality",
+        "Analytics",
+        "Advertising"
+      ]
+    },
+    "securityPractices": {
+      "dataEncrypted": true,
+      "userCanRequestDeletion": true
+    }
+  },
+  "contacts": {
+    "developerName": "Sapphire Live Inc.",
+    "developerEmail": "developer@sapphirelive.com",
+    "developerWebsite": "https://sapphirelive.com",
+    "developerAddress": "[Your Complete Business Address with ZIP Code]",
+    "privacyPolicyURL": "https://sapphirelive.com/legal/privacy-policy"
+  }
+}
